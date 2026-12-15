@@ -1,16 +1,16 @@
 {
- "verificado_em": "2026-11-23",
+ "verificado_em": "2026-12-15",
  "fonte": "https://satepsi.cfp.org.br/",
  "paginas": [
   {
    "status": "favoravel",
    "url": "https://satepsi.cfp.org.br/testesFavoraveis.cfm",
-   "linhas": 177
+   "linhas": 174
   },
   {
    "status": "desfavoravel",
    "url": "https://satepsi.cfp.org.br/testesDesfavoraveis.cfm",
-   "linhas": 242
+   "linhas": 245
   },
   {
    "status": "nao_privativo",
@@ -19,8 +19,8 @@
   }
  ],
  "contagens": {
-  "favoravel": 176,
-  "desfavoravel": 230,
+  "favoravel": 173,
+  "desfavoravel": 233,
   "nao_privativo": 25
  },
  "instrumentos": {
@@ -1023,7 +1023,7 @@
     "Construto": "Processos Neuropsicológicos ,Processos perceptivos/cognitivos",
     "Público Alvo": "Público geral, com idades entre 8 e 80 anos, alfabetizados, de todos os estados brasileiros, do ensino fundamental à pós-graduação. No entanto, para pessoas abaixo de 15 anos ou acima de 65 anos as normas devem ser utilizadas com maior cautela, devida à baixa representatividade amostral nos estudos psicométricos.",
     "Idade da amostra de normatização": "DE 8 ATÉ 80 anos",
-    "Aplicação": "INDIVIDUAL INFORMATIZADO ON LINE (REMOTO)",
+    "Aplicação": "INDIVIDUAL COLETIVO ON LINE (REMOTO)",
     "Correção": "INFORMATIZADO Data aprovação 06/12/2025 Prazo dos estudos de normatização 06/12/2040 Prazo dos estudos de validade 06/12/2040"
    }
   },
@@ -1465,21 +1465,6 @@
    }
   },
   {
-   "nome": "Escala de Autoeficácia para Escolha Profissional (EAE-EP)",
-   "status": "favoravel",
-   "nota": "Favorável",
-   "campos": {
-    "Autores": "ANA PAULO PORTO NORONHA RODOLFO A. M. AMBIEL",
-    "Editora": "CASAPSI LIVRARIA E",
-    "EDITORA": "LTDA",
-    "Construto": "autoeficácia",
-    "Público Alvo": "De 14 a 21 anos",
-    "Idade da amostra de normatização": "DE 14 ATÉ 21 anos",
-    "Aplicação": "INDIVIDUAL COLETIVO NÃO INFORMATIZADO",
-    "Correção": "INFORMATIZADO NÃO INFORMATIZADO Data aprovação 03/12/2011 Prazo dos estudos de normatização 03/12/2026 Prazo dos estudos de validade 03/12/2031"
-   }
-  },
-  {
    "nome": "Escala de Avaliação da Impulsividade - Formas A e B (EsAvI-A e EsAvI-B)",
    "status": "favoravel",
    "nota": "Favorável",
@@ -1520,20 +1505,6 @@
     "Idade da amostra de normatização": "DE 7 ATÉ 17 anos",
     "Aplicação": "INDIVIDUAL COLETIVO NÃO INFORMATIZADO",
     "Correção": "NÃO INFORMATIZADO Data aprovação 15/06/2012 Prazo dos estudos de normatização 15/06/2027 Prazo dos estudos de validade 15/06/2032"
-   }
-  },
-  {
-   "nome": "Escala de Avaliação Tipológica (EAT)",
-   "status": "favoravel",
-   "nota": "Favorável",
-   "campos": {
-    "Autores": "EMANUEL MARIANO TADEI",
-    "Editora": "NÃO SE APLICA",
-    "Construto": "Personalidade",
-    "Público Alvo": "De 13 a 63 anos",
-    "Idade da amostra de normatização": "DE 13 ATÉ 63 anos",
-    "Aplicação": "INDIVIDUAL COLETIVO INFORMATIZADO NÃO INFORMATIZADO ON LINE (REMOTO)",
-    "Correção": "NÃO INFORMATIZADO Data aprovação 03/12/2011 Prazo dos estudos de normatização 03/12/2026 Prazo dos estudos de validade 03/12/2031"
    }
   },
   {
@@ -1956,7 +1927,7 @@
    "nota": "Favorável",
    "campos": {
     "Autores": "EFRAIM ROJAS BOCCALANDRO",
-    "Editora": "Vetor",
+    "Editora": "VETOR",
     "Construto": "Inteligência",
     "Público Alvo": "A partir de 18 anos",
     "Idade da amostra de normatização": "DE 18 ATÉ 66 anos",
@@ -2478,20 +2449,6 @@
    }
   },
   {
-   "nome": "Método de Avaliação de Pessoas (MAPA)",
-   "status": "favoravel",
-   "nota": "Favorável",
-   "campos": {
-    "Autores": "NEYDE VIEIRA DUARTE",
-    "Editora": "NÃO SE APLICA",
-    "Construto": "Perfil e competência comportamental",
-    "Público Alvo": "De 18 a 61 anos",
-    "Idade da amostra de normatização": "DE 18 ATÉ 61 anos",
-    "Aplicação": "INDIVIDUAL COLETIVO INFORMATIZADO NÃO INFORMATIZADO",
-    "Correção": "INFORMATIZADO Data aprovação 03/12/2011 Prazo dos estudos de normatização 03/12/2026 Prazo dos estudos de validade 03/12/2031"
-   }
-  },
-  {
    "nome": "Myers-Briggs Type Indicator -Inventário de Tipos Psicológicos (MBTI )",
    "status": "favoravel",
    "nota": "Favorável",
@@ -2937,7 +2894,7 @@
     "Público Alvo": "De 15 a 60 anos",
     "Idade da amostra de normatização": "DE 15 ATÉ 60 anos",
     "Aplicação": "INDIVIDUAL COLETIVO NÃO INFORMATIZADO",
-    "Correção": "INFORMATIZADO NÃO INFORMATIZADO Data aprovação 18/11/2011 Prazo dos estudos de normatização 18/11/2026 - Atualização de normas em avaliação Prazo dos estudos de validade 18/11/2031"
+    "Correção": "INFORMATIZADO NÃO INFORMATIZADO Data aprovação 18/11/2011 Prazo dos estudos de normatização 18/11/2026 - Atualização de normas aprovada na Plenária de 05/12/2026, com vigência até 05/12/2041 Prazo dos estudos de validade 18/11/2031"
    }
   },
   {
@@ -3498,6 +3455,15 @@
    "campos": {
     "Autores": "CLAUCO PIOVANI",
     "Editora": "(sem informações) Data plenária 01/07/2005"
+   }
+  },
+  {
+   "nome": "BBT- TESTE DE FOTOS DE PROFISSÕES (BBT)",
+   "status": "desfavoravel",
+   "nota": "Desfavorável",
+   "campos": {
+    "Autores": "LUCY LEAL MELO-SILVA MARIANA ARAÚJO NOCE MARTIN ACHTNICH MILENA SHIMADA SONIA REGINA PASIAN",
+    "EDITORA": "HOGREFE CETEPP Data plenária 05/12/2026"
    }
   },
   {
@@ -4817,7 +4783,7 @@
    }
   },
   {
-   "nome": "Bateria de Funções Mentais para Motorista - Testes de Atenção (BFM-1 )",
+   "nome": "Bateria de Funções Mentais para Motorista - Testes de Atenção (BFM-1)",
    "status": "desfavoravel",
    "nota": "Desfavorável desde 22/08/2018 - estudos de normatização vencidos",
    "campos": {
@@ -4913,6 +4879,25 @@
     "Autores": "FERMINO FERNANDES SISTO SELMA CÁSSIA MARINELLI",
     "Editora": "VETOR",
     "EDITORA": "Data plenária 22/01/2005"
+   }
+  },
+  {
+   "nome": "Escala de Autoeficácia para Escolha Profissional (EAE-EP)",
+   "status": "desfavoravel",
+   "nota": "Desfavorável desde 03/12/2026 - estudos de normatização vencidos",
+   "campos": {
+    "Autores": "ANA PAULO PORTO NORONHA RODOLFO A. M. AMBIEL",
+    "Editora": "CASAPSI LIVRARIA E",
+    "EDITORA": "LTDA Data plenária 03/12/2011"
+   }
+  },
+  {
+   "nome": "Escala de Avaliação Tipológica (EAT)",
+   "status": "desfavoravel",
+   "nota": "Desfavorável desde 03/12/2026 - estudos de normatização vencidos",
+   "campos": {
+    "Autores": "EMANUEL MARIANO TADEI",
+    "Editora": "NÃO SE APLICA Data plenária 03/12/2011"
    }
   },
   {
